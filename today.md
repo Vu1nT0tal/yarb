@@ -1,74 +1,85 @@
-# 每日安全资讯（2026-11-29）
+# 每日安全资讯（2026-11-30）
 
 - Recent Commits to cve:main
-  - [Update Sat Nov 28 15:46:49 UTC 2026](https://github.com/trickest/cve/commit/d65d21c9c961e612e04370b86169f45523a68649)
-- obaby 𝐢‍𝐧⃝ void
-  - [QQ群用户清理情况说明](https://zhongxiaojie.cn/post/2526/)
+  - [Update Sun Nov 29 15:10:37 UTC 2026](https://github.com/trickest/cve/commit/dd51558cf090be44763d3931ca9793854d735d22)
+- 博客
+  - [E: Unable to locate package libgpgme11](https://dyrnq.com/e-unable-to-locate-package-libgpgme11/)
+  - [JDK21 –add-opens –add-exports](https://dyrnq.com/jdk21-add-opens-add-exports/)
+- Microsoft Security Blog
+  - [Defending against ARTEX with Microsoft Perception](https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/)
 - Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!
-  - [nukerat v1.9.3](https://kitploit.com/en/posts/nukerat-f4d1237f360d33a5)
-  - [BULLSEC](https://kitploit.com/en/tools/github/albatany/bullsec)
-  - [betterleaks v2.0.0-rc.16](https://kitploit.com/en/posts/betterleaks-69f0692385b78190)
-  - [leanrea](https://kitploit.com/en/tools/github/aicodeking/leanrea)
-  - [IPA-Decrypt](https://kitploit.com/en/tools/github/re13orn/ipa-decrypt)
-  - [bitchat v1.8.1](https://kitploit.com/en/posts/bitchat-90947183f1e43d60)
-  - [thc-hydra v9.9](https://kitploit.com/en/posts/thc-hydra-26a75b46bc8b375b)
-  - [faraday v5.26.0](https://kitploit.com/en/posts/faraday-bddebf6f602561cd)
-- 奇客Solidot–传递最新科技情报
-  - [图书作者指控英伟达做种盗版电子书](https://www.solidot.org/story?sid=86020)
-  - [前沿 AI 实验室可能找到了 RSA 的弱点](https://www.solidot.org/story?sid=86019)
-  - [能在PC上启动的 Lisp machine 仅 7KB 还带个打方块](https://www.solidot.org/story?sid=86018)
-  - [科学家用海鸟监视关闭 AIS 信号的船只](https://www.solidot.org/story?sid=86016)
-- 皮相
-  - [Scott Aaronson 和最近关于 P=NP 的传言](https://mp.weixin.qq.com/s?__biz=MzI0NDA5MDYyNA==&mid=2648257372&idx=1&sn=fc47b57d3e39406425e53516f7975e3b)
-- 黑海洋 - AI工具与技术教程｜免费资源与开发实战
-  - [YOLO：从0到1 游戏视觉推理模型的完整制作流程](https://blog.upx8.com/YOLO-0-1)
+  - [authentik version/2026.11.0-rc3](https://kitploit.com/en/posts/authentik-4bccc37061094f52)
+  - [copy-as-python-requests-ng](https://kitploit.com/en/tools/github/lukasz-rybak/copy-as-python-requests-ng)
+  - [redwitness](https://kitploit.com/en/tools/github/capture0x/redwitness)
+  - [worldmonitor — Updated!](https://kitploit.com/en/posts/worldmonitor-fcdd4e83bb9a2b9c)
+  - [red-book](https://kitploit.com/en/tools/github/v4resk/red-book)
+  - [masstin](https://kitploit.com/en/tools/github/jupyterj0nes/masstin)
+  - [Abracadabra](https://kitploit.com/en/tools/github/sheepchef/abracadabra)
+  - [juice-shop v20.5.0](https://kitploit.com/en/posts/juice-shop-00caaf2912152e4b)
+  - [sfdc-autoprobe](https://kitploit.com/en/tools/github/adityatelange/sfdc-autoprobe)
+  - [ARTEX — Updated!](https://kitploit.com/en/posts/artex-d7bb9814e43532a6)
+  - [Lab-RATS](https://kitploit.com/en/tools/github/k4n3co/lab-rats)
+  - [redamon v8.0.0](https://kitploit.com/en/posts/redamon-a8c39c1f864c52da)
+  - [HIRIS](https://kitploit.com/en/tools/github/k3ystr0k3r/hiris)
+  - [heretic — Updated!](https://kitploit.com/en/posts/heretic-95432dd913acd17c)
 - 黑鸟
-  - [Hugging Face三百多万个模型仓库扫描：5个GGUF模型携带木马](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190122&idx=1&sn=152c0bbf2cac561d537296f3073b1af7)
-- 看雪学苑
-  - [检测大全：Android 检测对抗源码级实战（配套3大自研工具）](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458624657&idx=2&sn=dbce1e15992286f8f4310873235a8e1d)
-  - [安卓root方案APatch SELinux_hide mmap ABI漏洞分析](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458624657&idx=1&sn=1414b6655d95ee3d6f624881d5d53838)
-- 青衣十三楼飞花堂
-  - [NSFOCUS旧友记--quack给我五本《夹缝生长》](https://mp.weixin.qq.com/s?__biz=MzUzMjQyMDE3Ng==&mid=2247490108&idx=1&sn=6486a216a9a637fa1cdd87209f48863d)
-- 中国信息安全
-  - [中国信息安全测评中心与讯飞数码、星盾智能公司合作成立人工智能安全技术联合创新中心](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664268809&idx=1&sn=074c1c3479b07a517854b1691139564f)
-- 安全圈
-  - [【安全圈】约 37.5GB：全球最大域名注册商 GoDaddy 被爆数据泄露，含薪酬等员工信息](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080104&idx=3&sn=46634675de8f39447d57e414df66d303)
-  - [【安全圈】美空军云系统遭黑客入侵，大量战术、人事及后勤相关敏感数据或面临安全威胁](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080104&idx=2&sn=2fe8bfc781ec52cfe9f89a05c440ace1)
-  - [【安全圈】“微软 2026 最大宕机”事件后，Outlook 和 GitHub 再次反馈出现服务故障](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080104&idx=1&sn=6bf9da482c8a864832eb8b0639faf4fd)
-- 极客公园
-  - [AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作 | 极客早知道](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117543&idx=1&sn=ac03f5c1a0a62e978167ba2c0c428fa2)
-- 安全研究GoSSIP
-  - [PRISM 2027 征稿通知 | 第二届攻击溯源与智能安全推理研讨会](https://mp.weixin.qq.com/s?__biz=Mzg5ODUxMzg0Ng==&mid=2247502623&idx=1&sn=cbd686bda81b05b88f129502a722e672)
-- Over Security
-  - [Review of Claude's Personal Finance Feature](https://catchingphish.com/claude-personal-finance-review/)
-  - [Dimension of Retrospection: What The Twilight Zone Can Teach Us About Our Own Technological Age](https://catchingphish.com/dimension-of-retrospection/)
-  - [College Board confirms data breach after unauthorized password changes](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/)
-  - [Q-Dir and DesktopOK Windows utilities compromised to push Python RAT](https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/)
-  - [WormGPT and FraudGPT in 2026: what still exists](https://ransomnews.com/wormgpt-fraudgpt-2026/)
-- LastKnight.com Feed
-  - [DOPO LA MORTE (dell’azienda coi tuoi dati)](https://mgpf.it/2026/11/28/dati-dopo-il-fallimento.html)
-- 丁爸 情报分析师的工具箱
-  - [【资料】湾湾军事期刊文献汇总分析报告（26年10月）](https://mp.weixin.qq.com/s?__biz=MzI2MTE0NTE3Mw==&mid=2651158121&idx=1&sn=b23bac67fcafc1170f255aae18e81fa1)
-- Security Affairs
-  - [U.S. CISA adds Drupal Core and GeoServer flaws to its Known Exploited Vulnerabilities catalog](https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html)
-  - [Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot](https://securityaffairs.com/204166/cyber-crime/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot.html)
-  - [Fake Government App Exposes Italy’s Expanding Spyware Surveillance Industry](https://securityaffairs.com/204142/intelligence/fake-government-app-exposes-italys-expanding-spyware-surveillance-industry.html)
-- The Hacker News
-  - [pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html)
-- bellingcat
-  - [Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say](https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/)
-- KitPloit - PenTest Tools!
-  - [nukerat v1.9.3](https://kitploit.com/en/posts/nukerat-f4d1237f360d33a5)
-  - [BULLSEC](https://kitploit.com/en/tools/github/albatany/bullsec)
-  - [betterleaks v2.0.0-rc.16](https://kitploit.com/en/posts/betterleaks-69f0692385b78190)
-  - [leanrea](https://kitploit.com/en/tools/github/aicodeking/leanrea)
-  - [IPA-Decrypt](https://kitploit.com/en/tools/github/re13orn/ipa-decrypt)
-  - [bitchat v1.8.1](https://kitploit.com/en/posts/bitchat-90947183f1e43d60)
-  - [thc-hydra v9.9](https://kitploit.com/en/posts/thc-hydra-26a75b46bc8b375b)
-  - [faraday v5.26.0](https://kitploit.com/en/posts/faraday-bddebf6f602561cd)
-- Daniel Miessler
-  - [Turning Two Stream Decks Into a Live Control Panel for the House](https://danielmiessler.com/blog/stream-deck-home-control?utm_source=rss&utm_medium=feed&utm_campaign=website)
-- OnionSec
-  - [每月 100G 流量用完了](https://mp.weixin.qq.com/s?__biz=MzUyMTUwMzI3Ng==&mid=2247486620&idx=1&sn=38cf3ed8a9f40e8893548cda83f39928)
+  - [当 AI 公司破产后，聊天记录数据何去何从](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190132&idx=1&sn=eec0b80825cab5e1f765814bf70523ad)
+- 奇客Solidot–传递最新科技情报
+  - [天文学家在月球表面下发现巨大隧道证据](https://www.solidot.org/story?sid=86022)
+  - [逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持](https://www.solidot.org/story?sid=86021)
+- 我的安全视界观
+  - [AI渗透太强，十余人深夜加班填坑](https://mp.weixin.qq.com/s?__biz=MzI3Njk2OTIzOQ==&mid=2247488314&idx=1&sn=f77d86a36db5bbe920319b2156e6321d)
 - 安全分析与研究
-  - [上下文完整性验证与隔离](https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&mid=2247497356&idx=1&sn=fb4f0a45b82d49eb1257a28ced134c39)
+  - [Agent目标劫持对抗性防御](https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&mid=2247497357&idx=1&sn=3f161b42f0e108179133f9fd17b452cc)
+- 安全研究GoSSIP
+  - [ACM CCS 2026 参会小记（番外篇）：从 CCS 会场到荷兰街头](https://mp.weixin.qq.com/s?__biz=Mzg5ODUxMzg0Ng==&mid=2247502667&idx=2&sn=52d5c57058b9ed512bc862d9a3f0cf45)
+  - [广义黎曼猜想会梦到RSA吗](https://mp.weixin.qq.com/s?__biz=Mzg5ODUxMzg0Ng==&mid=2247502667&idx=1&sn=2c80447e7fa7c62a4ff24e4bb31c91dd)
+- 安全圈
+  - [【安全圈】黑客利用 AI 工具入侵美国大学理事会系统，部分用户账号信息泄露](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080115&idx=3&sn=5485b99eeac2ab6ba513f302c553b4f2)
+  - [【安全圈】电子政务平台 DIGIT 曝出严重 SQL 注入漏洞](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080115&idx=2&sn=8a01cdd9eb26ba4a0e08e3b376b08566)
+  - [【安全圈】教育系统内鬼出卖3.5万学生信息 黑产链条被斩断](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080115&idx=1&sn=d9c7979b5b8b4b19ab8ccc7ca2f01724)
+- 安全行者老霍
+  - [AI 在渗透测试中的使用调查](https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&mid=2247486974&idx=1&sn=86abea92368ac35655ace7c4e7d6891e)
+- Over Security
+  - [Hackers Eat Pizza // Xmas Edition 2026🍕🎄](https://www.hacklabg.net/news/bitm-community/hackers-eat-pizza-xmas-edition-2026%f0%9f%8d%95%f0%9f%8e%84/)
+  - [New Balance Japan suffers breach exposing 3.7 million customer records](https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/)
+  - [Webz.io launches self-service dark web APIs with free monthly credits](https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/)
+  - [Doxbin: what it is and what victims can do](https://ransomnews.com/doxbin-explained-2026/)
+  - [Se l’intelligenza artificiale scrive le nostre cartelle cliniche](https://guerredirete.substack.com/p/se-lintelligenza-artificiale-scrive)
+- 极客公园
+  - [造物 100 #15｜钓鱼前先让机器人找鱼窝、洗烘消杀一台搞定的洗鞋机器人、手把手教你打高尔夫的 AI 教练](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117564&idx=1&sn=ec3d62c1a638b3e48761e1f0ef9d9488)
+  - [谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元 | 极客早知道](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117559&idx=1&sn=96f8f6c4a72174e41b8ef0da516b4b15)
+- Have I Been Pwned latest breaches
+  - [Decathlon - 137,535 breached accounts](https://haveibeenpwned.com/Breach/Decathlon)
+- 熵减矩阵
+  - [GunyahVM：骁龙 Linux 平板下的桌面虚拟机应用](https://mp.weixin.qq.com/s?__biz=Mzg2MTc1NDAxMA==&mid=2247485546&idx=1&sn=d60f8891166b333ef9a7d4c713f7fefe)
+- BorderGate
+  - [Vectorised Embedding Inversion](https://www.bordergate.co.uk/vectorised-embedding-inversion/)
+- 丁爸 情报分析师的工具箱
+  - [【开源报告】印度研究与分析室（R&AW）深度调研报告](https://mp.weixin.qq.com/s?__biz=MzI2MTE0NTE3Mw==&mid=2651158134&idx=1&sn=856705bb1136feb96b00d529e3decb82)
+  - [【开源报告】印度情报改革深度调研报告](https://mp.weixin.qq.com/s?__biz=MzI2MTE0NTE3Mw==&mid=2651158126&idx=1&sn=a490aa27a592713dbc8b2b90a87b8cd2)
+- SANS Internet Storm Center, InfoCON: green
+  - [Backdoored PHP Obfuscator, (Sun, Nov 29th)](https://isc.sans.edu/diary/rss/33556)
+  - [Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)](https://isc.sans.edu/diary/rss/33544)
+  - [&#x26;#xa;YARA-X 1.24.0 &#x26; YARA-X 1.25.0 Release, (Sun, Nov 29th)](https://isc.sans.edu/diary/rss/33542)
+  - [Wireshark 4.6.10 Released, (Sun, Nov 29th)](https://isc.sans.edu/diary/rss/33540)
+- KitPloit - PenTest Tools!
+  - [authentik version/2026.11.0-rc3](https://kitploit.com/en/posts/authentik-4bccc37061094f52)
+  - [copy-as-python-requests-ng](https://kitploit.com/en/tools/github/lukasz-rybak/copy-as-python-requests-ng)
+  - [redwitness](https://kitploit.com/en/tools/github/capture0x/redwitness)
+  - [worldmonitor — Updated!](https://kitploit.com/en/posts/worldmonitor-fcdd4e83bb9a2b9c)
+  - [red-book](https://kitploit.com/en/tools/github/v4resk/red-book)
+  - [masstin](https://kitploit.com/en/tools/github/jupyterj0nes/masstin)
+  - [Abracadabra](https://kitploit.com/en/tools/github/sheepchef/abracadabra)
+  - [juice-shop v20.5.0](https://kitploit.com/en/posts/juice-shop-00caaf2912152e4b)
+  - [sfdc-autoprobe](https://kitploit.com/en/tools/github/adityatelange/sfdc-autoprobe)
+  - [ARTEX — Updated!](https://kitploit.com/en/posts/artex-d7bb9814e43532a6)
+  - [Lab-RATS](https://kitploit.com/en/tools/github/k4n3co/lab-rats)
+  - [redamon v8.0.0](https://kitploit.com/en/posts/redamon-a8c39c1f864c52da)
+  - [HIRIS](https://kitploit.com/en/tools/github/k3ystr0k3r/hiris)
+  - [heretic — Updated!](https://kitploit.com/en/posts/heretic-95432dd913acd17c)
+- Security Affairs
+  - [SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 10](https://securityaffairs.com/204269/ai/security-affairs-ai-cybersecurity-newsletter-round-10.html)
+  - [SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 124](https://securityaffairs.com/204244/malware/security-affairs-malware-newsletter-round-124.html)
+  - [Security Affairs newsletter Round 606 by Pierluigi Paganini – INTERNATIONAL EDITION](https://securityaffairs.com/204231/security/security-affairs-newsletter-round-606-by-pierluigi-paganini-international-edition.html)
+  - [NFS2ROOT: 12-Year-Old Linux NFS Flaw Gives Attackers Root](https://securityaffairs.com/204204/security/nfs2root-12-year-old-linux-nfs-flaw-gives-attackers-root.html)
